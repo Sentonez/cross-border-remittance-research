@@ -1,0 +1,47 @@
+{
+  "release": "v1-author-review-candidate",
+  "created_utc": "2026-12-17T10:44:18.616504+00:00",
+  "status": "not_public_deposit",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 4771,
+      "sha256": "579cc60d78174164fe4bd4572cc894cde853fe7cc37730294629b00eb6401ff0"
+    },
+    {
+      "path": "documentation/CLEAN_REPRODUCTION_GUIDE.md",
+      "size_bytes": 3733,
+      "sha256": "5a58d2ae7c4dbcaa41c5ccb7cbf360e1015ad8a7f4663cd8326899063ecbd2ab"
+    },
+    {
+      "path": "documentation/REPRODUCIBILITY_PORTABILITY_AUDIT.md",
+      "size_bytes": 5372,
+      "sha256": "dd6739980d9059adda432e3b08c6331c010d66cb54453fb707bb389ae39fbba3"
+    },
+    {
+      "path": "documentation/requirements-base.txt",
+      "size_bytes": 13,
+      "sha256": "7c3194b101c68d4c524948fd09ec3dff5e7ecf54f11e8ccc23440ff932a604e7"
+    },
+    {
+      "path": "documentation/requirements-ml.txt",
+      "size_bytes": 22,
+      "sha256": "29020782bd6e8c72c6945a09e43de0bcfefe8fe041753a042ae915342418bbf9"
+    },
+    {
+      "path": "provenance/dataset_file_checksums.json",
+      "size_bytes": 1357,
+      "sha256": "33aa7b5ad7c2610f2101fa99255d23097a04d84586ffd05b7fe7824c82b22a0b"
+    },
+    {
+      "path": "source_archives/Cross_Border_Remittance_Reproducibility_Package_v5.zip",
+      "size_bytes": 6696173,
+      "sha256": "5f508267e8a60314696db1c699d6a782663e7d0ca4e6aa4f295160d07f48b224"
+    },
+    {
+      "path": "source_archives/Research_Supplementary_Artifacts_v1.zip",
+      "size_bytes": 6272006,
+      "sha256": "a7be2e046bb519a7979efb198a344603ad6570a7680c609a71b094fbe1d29e36"
+    }
+  ]
+}

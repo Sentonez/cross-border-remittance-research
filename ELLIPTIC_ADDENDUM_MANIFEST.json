@@ -1,0 +1,26 @@
+{
+  "ELLIPTIC_REPRODUCTION_ADDENDUM.md": {
+    "bytes": 2479,
+    "sha256": "5b7903b050560c4d375a83af6cc33cab007e8bff85757f6ad754e037ec178c23"
+  },
+  "elliptic_baseline_experiment_metadata.json": {
+    "bytes": 956,
+    "sha256": "44ebe474c174e05f14fef8daa7e01143567a4150e73526103a976facc7b0edc0"
+  },
+  "elliptic_baseline_test_metrics_rerun.csv": {
+    "bytes": 929,
+    "sha256": "36ab2b613638c2df08a3f45f6843165b4fb183ec82c2ec932a0f0118ec230c2f"
+  },
+  "experiments_train_elliptic.py": {
+    "bytes": 5918,
+    "sha256": "d823e29920d6822ed87ac242c3a5b486f60f42b26222e9aac6e5f612130b1ccb"
+  },
+  "logistic_regression_three_seed_rerun.csv": {
+    "bytes": 815,
+    "sha256": "44be06fdd86034517b8fea3931d06dcd57910badb4ba3b737332f451e38cb5d3"
+  },
+  "run_matched_baseline.py": {
+    "bytes": 3756,
+    "sha256": "2748c8156e1143ba86731516d0580ebaa80468922d446133fea681409cc6ab25"
+  }
+}

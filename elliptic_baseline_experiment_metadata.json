@@ -1,0 +1,22 @@
+{
+  "dataset": "Elliptic Bitcoin transaction graph dataset",
+  "source_files": [
+    "elliptic_txs_features.csv",
+    "elliptic_txs_classes.csv",
+    "elliptic_txs_edgelist.csv"
+  ],
+  "feature_rows": 203769,
+  "feature_columns_including_id_and_timestep": 167,
+  "edge_rows": 234355,
+  "label_counts": {
+    "unknown": 157205,
+    "licit_class_2": 42019,
+    "illicit_class_1": 4545
+  },
+  "split": "chronological: train time steps 1-29; validation 30-39; test 40-49",
+  "unknown_labels": "excluded from supervised training and evaluation",
+  "features": "time_step plus 165 provided transaction features; transaction ID excluded",
+  "threshold_rule": "select threshold on validation set for maximum recall subject to FPR <= 0.05",
+  "random_state": 42,
+  "warning": "One fixed chronological split and one model seed; exploratory baseline results, not multi-seed inferential evidence. Dataset is Bitcoin transaction graph data, not fiat remittance data."
+}
